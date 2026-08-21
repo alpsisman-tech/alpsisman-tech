@@ -65,4 +65,4 @@ Most of the interesting work is in private repos. Happy to walk through any of i
 
 ## Reach me
 
-**[alp.sisman@gmail.com](mailto:alp.sisman@gmail.com)** &nbsp;·&nbsp; **[seamuk.com](https://seamuk.com)**
+**[alp.autoevents@gmail.com](mailto:alp.autoevents@gmail.com)** &nbsp;·&nbsp; **[seamuk.com](https://seamuk.com)**
