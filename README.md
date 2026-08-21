@@ -22,7 +22,7 @@ The rule the whole system is built around: **it will never invent a price.** If 
 - Multi-tenant on Supabase, per-tenant row-level security, fail-closed
 - Four surfaces on one core: web console, Slack command, an MCP server so Claude can query the catalogue, a WeasyPrint PDF service
 - A golden-case regression harness that has to go green before any prompt or model change ships
-- Quoting daily inside a ~2,000-person nonwovens and microfibre manufacturer
+- Live on the sales inbox of a ~2,000-person nonwovens and microfibre manufacturer
 
 **[quotewright.seamuk.com](https://quotewright.seamuk.com)**
 
